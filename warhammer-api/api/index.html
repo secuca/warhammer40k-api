@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <div class="descricao">
+  
+</div>
+<head>
+<meta charset="UTF-8">
+<title>Warhammer 40k</title>
+
+<style>
+body {
+    margin: 0;
+    background: linear-gradient(rgba(0,0,0,0.9), rgba(0,0,0,0.95)),
+    url("https://1000logos.net/wp-content/uploads/2022/11/Warhammer-logo.png");
+    background-size: cover;
+    color: #eee;
+    text-align: center;
+    font-family: Arial;
+}
+
+h1 {
+    color: gold;
+    text-shadow: 0 0 10px gold;
+}
+
+    
+    .card {
+    background: rgba(0,0,0,0.85);
+    border: 1px solid gold;
+    margin: 10px;
+    padding: 10px;
+    display: inline-block;
+    width: 220px;
+    border-radius: 10px;
+
+    position: relative;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px gold;
+}
+
+
+.descricao {
+
+
+    display: none;
+    margin-top: 5px;
+    color: #ccc;
+
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+
+    background: rgba(0,0,0,0.95);
+    color: white;
+
+    padding: 10px;
+    font-size: 13px;
+
+    transform: translateY(100%);
+    transition: 0.3s;
+}
+
+.descricao.ativa {
+    display: block;
+}
+
+
+.card:hover .descricao {
+    transform: translateY(0);
+}
+
+img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border: 2px solid gold;
+}
+
+button {
+    background: black;
+    color: gold;
+    border: 1px solid gold;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    background: rgba(0,0,0,0.85);
+    border: 1px solid gold;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.item img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    margin-right: 15px;
+    border: 2px solid gold;
+}
+
+.conteudo {
+    text-align: left;
+}
+
+
+</style>
+</head>
+
+<input id="busca" placeholder="Buscar por nome..." oninput="filtrar()">
+
+<select id="filtroFaccao" onchange="filtrar()">
+    <option value="">Todas as facções</option>
+    <option value="Imperium">Imperium</option>
+    <option value="Chaos">Chaos</option>
+    <option value="Orks">Orks</option>
+    <option value="Necrons">Necrons</option>
+    <option value="Aeldari">Aeldari</option>
+    <option value="Drukhari">Drukhari</option>
+    <option value="Tau Empire">Tau Empire</option>
+    <option value="Tyranids">Tyranids</option>
+    <option value="Genestealer Cult">Genestealer Cult</option>
+    <option value="Leagues of Votann">Leagues of Votann</option>
+</select>
+
+<body  background: blue; >
+
+    
+
+<h1>Warhammer 40k</h1>
+
+<h2>Adicionar</h2>
+<input id="nome" placeholder="Nome"><br><br>
+<input id="faccao" placeholder="Facção"><br><br>
+<input id="classe" placeholder="Classe"><br><br>
+<input id="imagem" placeholder="URL da imagem"><br><br>
+
+<button onclick="salvar()">Salvar</button>
+
+<hr>
+
+<ul id="lista"></ul>
+
+<h2>Lista</h2>
+<button onclick="listar()">Atualizar</button>
+
+<div id="lista"></div>
+
+
+
+<script>
+
+function salvar() {
+    let nome = document.getElementById("nome").value;
+    let faccao = document.getElementById("faccao").value;
+    let classe = document.getElementById("classe").value;
+    let imagem = document.getElementById("imagem").value;
+
+    fetch("http://localhost/warhammer-api/api/save.php", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/x-www-form-urlencoded"
+        },
+        body: `nome=${nome}&faccao=${faccao}&classe=${classe}&imagem=${imagem}`
+    }).then(() => listar());
+}
+
+function listar() {
+    fetch("http://localhost/warhammer-api/api/list.php")
+    .then(r => r.json())
+    .then(dados => {
+
+        let div = document.getElementById("lista");
+        div.innerHTML = "";
+
+        dados.forEach(p => {
+         div.innerHTML += `
+         <div class="card">
+         <h3>${p.nome}</h3>
+         <img src="${p.imagem || 'https://via.placeholder.com/150'}">
+             <p>${p.faccao}</p>
+                    <p>${p.classe}</p>
+                    <button onclick="remover('${p.id}')">Excluir</button>
+                </div>
+            `;
+        });
+    });
+}
+
+function remover(id) {
+    fetch("http://localhost/warhammer-api/api/delete.php", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/x-www-form-urlencoded"
+        },
+        body: `id=${id}`
+    }).then(() => listar());
+}
+
+listar();
+
+</script>
+
+</body>
+</html>

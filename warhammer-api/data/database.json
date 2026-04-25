@@ -1,0 +1,202 @@
+[
+  {
+    "id": "1",
+    "nome": "Ultramarine",
+    "faccao": "Imperium",
+    "classe": "Space Marine",
+    "imagem": "http://localhost/warhammer-api/img/ultramarine.jpg",
+    "descricao": "Guerreiro disciplinado dos Ultramarines, símbolo de honra e estratégia no Imperium."
+  },
+  {
+    "id": "2",
+    "nome": "Ork Boy",
+    "faccao": "Orks",
+    "classe": "Guerreiro",
+    "imagem": "http://localhost/warhammer-api/img/Ork_Boy.jpg",
+    "descricao": "Ork brutal que vive para lutar, forte e caótico, movido pela guerra constante."
+  },
+  {
+    "id": "3",
+    "nome": "Blood Angel",
+    "faccao": "Imperium",
+    "classe": "Space Marine",
+    "imagem": "http://localhost/warhammer-api/img/blood-angel.jpg",
+    "descricao": "Space Marine nobre com sede de sangue, dividido entre honra e maldição."
+  },
+  {
+    "id": "4",
+    "nome": "Dark Angel",
+    "faccao": "Imperium",
+    "classe": "Space Marine",
+    "imagem": "http://localhost/warhammer-api/img/dark-angel.jpg",
+    "descricao": "Capítulo misterioso e secreto, caçando seus próprios traidores."
+  },
+  {
+    "id": "5",
+    "nome": "Imperial Guard",
+    "faccao": "Imperium",
+    "classe": "Soldado",
+    "imagem": "http://localhost/warhammer-api/img/guard.jpg",
+    "descricao": "Soldados humanos comuns que enfrentam horrores cósmicos com coragem."
+  },
+  {
+    "id": "6",
+    "nome": "Adepta Sororitas",
+    "faccao": "Imperium",
+    "classe": "Religiosa",
+    "imagem": "http://localhost/warhammer-api/img/a_sisters.jpg",
+    "descricao": "Guerreiras fanáticas da fé imperial, armadas com fogo e devoção."
+  },
+  {
+    "id": "7",
+    "nome": "Adeptus Mechanicus",
+    "faccao": "Imperium",
+    "classe": "Tecnopadre",
+    "imagem": "http://localhost/warhammer-api/img/mechanicus.jpg",
+    "descricao": "Sacerdotes da máquina que veneram a tecnologia como religião."
+  },
+  {
+    "id": "8",
+    "nome": "Grey Knights",
+    "faccao": "Imperium",
+    "classe": "Elite",
+    "imagem": "http://localhost/warhammer-api/img/grey-knight.jpg",
+    "descricao": "Elite secreta especializada em combater demônios do caos."
+  },
+  {
+    "id": "9",
+    "nome": "Custodes",
+    "faccao": "Imperium",
+    "classe": "Guarda Imperial",
+    "imagem": "http://localhost/warhammer-api/img/custodes.jpg",
+    "descricao": "Guardiões supremos do Imperador, quase invencíveis em combate."
+  },
+  {
+    "id": "10",
+    "nome": "Chaos Space Marine",
+    "faccao": "Chaos",
+    "classe": "Traidor",
+    "imagem": "http://localhost/warhammer-api/img/chaos-marine.jpg",
+    "descricao": "Ex-Space Marines corrompidos pelas forças do Caos."
+  },
+  {
+    "id": "11",
+    "nome": "Khorne Berzerker",
+    "faccao": "Chaos",
+    "classe": "Berserker",
+    "imagem": "http://localhost/warhammer-api/img/khorne.jpg",
+    "descricao": "Guerreiro insano devoto do deus da guerra e do sangue."
+  },
+  {
+    "id": "12",
+    "nome": "Plague Marine",
+    "faccao": "Chaos",
+    "classe": "Doente",
+    "imagem": "http://localhost/warhammer-api/img/nurgle.jpg",
+    "descricao": "Soldado imortal corrompido por doenças do deus Nurgle."
+  },
+  {
+    "id": "13",
+    "nome": "Thousand Sons",
+    "faccao": "Chaos",
+    "classe": "Psíquico",
+    "imagem": "http://localhost/warhammer-api/img/tzeentch.jpg",
+    "descricao": "Feiticeiros do caos dominando poderes psíquicos proibidos."
+  },
+  {
+    "id": "14",
+    "nome": "Emperor's Children",
+    "faccao": "Chaos",
+    "classe": "Slaanesh",
+    "imagem": "http://localhost/warhammer-api/img/slaanesh.jpg",
+    "descricao": "Seguidores da perfeição e do excesso sob Slaanesh."
+  },
+  {
+    "id": "15",
+    "nome": "Necron Warrior",
+    "faccao": "Necrons",
+    "classe": "Robótico",
+    "imagem": "http://localhost/warhammer-api/img/necron.jpg",
+    "descricao": "Máquina viva reanimada com tecnologia ancestral."
+  },
+  {
+    "id": "16",
+    "nome": "Necron Overlord",
+    "faccao": "Necrons",
+    "classe": "Comandante",
+    "imagem": "http://localhost/warhammer-api/img/necron-lord.jpg",
+    "descricao": "Líder necron com inteligência fria e domínio total."
+  },
+  {
+    "id": "17",
+    "nome": "Eldar Guardian",
+    "faccao": "Aeldari",
+    "classe": "Soldado",
+    "imagem": "http://localhost/warhammer-api/img/eldar.jpg",
+    "descricao": "Soldado ágil e preciso de uma raça antiga e avançada."
+  },
+  {
+    "id": "18",
+    "nome": "Dark Eldar Raider",
+    "faccao": "Drukhari",
+    "classe": "Pirata",
+    "imagem": "http://localhost/warhammer-api/img/drukhari.jpg",
+    "descricao": "Piratas cruéis que atacam para capturar e torturar."
+  },
+  {
+    "id": "19",
+    "nome": "Harlequin",
+    "faccao": "Aeldari",
+    "classe": "Artista de guerra",
+    "imagem": "http://localhost/warhammer-api/img/harlequin.jpg",
+    "descricao": "Combatente acrobático que mistura dança e morte."
+  },
+  {
+    "id": "20",
+    "nome": "Tau Fire Warrior",
+    "faccao": "Tau Empire",
+    "classe": "Atirador",
+    "imagem": "http://localhost/warhammer-api/img/tau.jpg",
+    "descricao": "Soldado disciplinado focado em combate à distância."
+  },
+  {
+    "id": "21",
+    "nome": "Kroot",
+    "faccao": "Tau Empire",
+    "classe": "Mercenário",
+    "imagem": "http://localhost/warhammer-api/img/kroot.jpg",
+    "descricao": "Guerreiro alienígena que evolui ao consumir inimigos."
+  },
+  {
+    "id": "22",
+    "nome": "Tyranid Gaunt",
+    "faccao": "Tyranids",
+    "classe": "Criatura",
+    "imagem": "http://localhost/warhammer-api/img/tyranid.jpg",
+    "descricao": "Criatura biológica controlada por uma mente coletiva."
+  },
+  {
+    "id": "23",
+    "nome": "Hive Tyrant",
+    "faccao": "Tyranids",
+    "classe": "Líder biológico",
+    "imagem": "http://localhost/warhammer-api/img/hive-tyrant.jpg",
+    "descricao": "Monstro colossal que comanda enxames Tyranid."
+  },
+  {
+    "id": "24",
+    "nome": "Genestealer",
+    "faccao": "Genestealer Cult",
+    "classe": "Infiltrador",
+    "imagem": "http://localhost/warhammer-api/img/genestealer.jpg",
+    "descricao": "Criatura furtiva que infiltra e corrompe populações."
+  },
+  {
+    "id": "25",
+    "nome": "Votann Warrior",
+    "faccao": "Leagues of Votann",
+    "classe": "Anão espacial",
+    "imagem": "http://localhost/warhammer-api/img/votann.jpg",
+    "descricao": "Guerreiro resistente com tecnologia avançada e tradição."
+  }
+]
